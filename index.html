@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f2ea" />
+    <meta
+      name="description"
+      content="ByteFork builds pragmatic software, infrastructure automation, and developer tooling."
+    />
+    <meta property="og:title" content="ByteFork" />
+    <meta
+      property="og:description"
+      content="Pragmatic software, infrastructure, and developer tooling."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bytefork.github.io/" />
+    <meta
+      property="og:image"
+      content="https://bytefork.github.io/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="2400" />
+    <meta property="og:image:height" content="1260" />
+    <meta
+      property="og:image:alt"
+      content="ByteFork - Pragmatic engineering without ceremony."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://bytefork.github.io/" />
+    <title>ByteFork — Pragmatic engineering</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&amp;family=Geist+Mono:wght@400;500;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <header class="site-header" aria-label="Site header">
+      <a class="brand" href="#top" aria-label="ByteFork home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 34 34" focusable="false">
+            <circle cx="10" cy="17" r="2.2"></circle>
+            <circle cx="17" cy="17" r="2.2"></circle>
+            <circle cx="24" cy="17" r="2.2"></circle>
+          </svg>
+        </span>
+        <span class="brand-name">ByteFork</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#principles">Principles</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <svg
+            class="hero-grid"
+            viewBox="0 0 1200 800"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <defs>
+              <pattern
+                id="dotgrid"
+                x="0"
+                y="0"
+                width="36"
+                height="36"
+                patternUnits="userSpaceOnUse"
+              >
+                <circle
+                  cx="1.2"
+                  cy="1.2"
+                  r="1.2"
+                  fill="rgba(21,25,27,0.13)"
+                ></circle>
+              </pattern>
+              <radialGradient id="fade" cx="78%" cy="42%" r="68%">
+                <stop offset="0%" stop-color="rgba(246,242,234,0)"></stop>
+                <stop offset="62%" stop-color="rgba(246,242,234,0.45)"></stop>
+                <stop offset="100%" stop-color="rgba(246,242,234,1)"></stop>
+              </radialGradient>
+            </defs>
+            <rect width="1200" height="800" fill="url(#dotgrid)"></rect>
+            <rect width="1200" height="800" fill="url(#fade)"></rect>
+          </svg>
+          <div class="hero-glyph">
+            <svg viewBox="0 0 360 360" aria-hidden="true">
+              <g
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.25"
+                opacity="0.5"
+              >
+                <circle cx="180" cy="180" r="64"></circle>
+                <circle cx="180" cy="180" r="118"></circle>
+                <circle cx="180" cy="180" r="172"></circle>
+              </g>
+              <g class="hero-orbit">
+                <circle cx="180" cy="62" r="6.5" fill="currentColor"></circle>
+              </g>
+              <g class="hero-orbit hero-orbit-2">
+                <circle cx="298" cy="180" r="5" fill="currentColor"></circle>
+              </g>
+              <g class="hero-orbit hero-orbit-3">
+                <circle cx="180" cy="244" r="4" fill="currentColor"></circle>
+              </g>
+              <g fill="currentColor">
+                <circle cx="156" cy="180" r="6"></circle>
+                <circle cx="180" cy="180" r="6"></circle>
+                <circle cx="204" cy="180" r="6"></circle>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Software · Infrastructure · Tooling</p>
+          <h1 id="hero-title">
+            Pragmatic<br />engineering<br /><em>without ceremony.</em>
+          </h1>
+          <p class="hero-copy">
+            ByteFork ships the un-flashy infrastructure, automation, and
+            developer tools that quietly carry teams &mdash; built to be read
+            under pressure.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">
+              <span>See the work</span>
+              <svg aria-hidden="true" viewBox="0 0 16 16">
+                <path
+                  d="M3 8h9.5M9 4.5 12.5 8 9 11.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </a>
+            <a
+              class="button secondary"
+              href="https://github.com/ByteFork"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M12 .5a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.04c-3.34.72-4.04-1.42-4.04-1.42-.54-1.38-1.32-1.75-1.32-1.75-1.08-.74.08-.72.08-.72 1.2.08 1.84 1.23 1.84 1.23 1.06 1.82 2.8 1.3 3.48.99.1-.78.42-1.3.76-1.6-2.66-.3-5.46-1.34-5.46-5.94 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.46 11.46 0 0 1 6 0C17 4.63 18 4.95 18 4.95c.65 1.66.24 2.88.12 3.18.76.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.63-5.48 5.93.43.38.82 1.1.82 2.23v3.3c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"
+                ></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Status</dt>
+              <dd>
+                <span class="pulse" aria-hidden="true"></span>Open for work
+              </dd>
+            </div>
+            <div>
+              <dt>Tooling</dt>
+              <dd>You name it</dd>
+            </div>
+            <div>
+              <dt>Fit</dt>
+              <dd>Built to spec</dd>
+            </div>
+            <div>
+              <dt>Approach</dt>
+              <dd>Each problem on its own terms</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Focus</p>
+          <h2 id="work-title">
+            Tools that remove friction from engineering work.
+          </h2>
+          <p class="section-lede">
+            Three areas where careful tooling repays itself many times over.
+          </p>
+        </div>
+        <div class="focus-grid">
+          <article>
+            <span class="item-index">01</span>
+            <h3>Developer tooling</h3>
+            <p>
+              Small, sharp utilities for build systems, GitHub workflows, and
+              local feedback loops.
+            </p>
+          </article>
+          <article>
+            <span class="item-index">02</span>
+            <h3>Infrastructure automation</h3>
+            <p>
+              Repeatable deployment, configuration, and operational workflows
+              that are easy to inspect.
+            </p>
+          </article>
+          <article>
+            <span class="item-index">03</span>
+            <h3>Operational clarity</h3>
+            <p>
+              Reporting and observability helpers that make system behavior
+              visible before it becomes urgent.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section projects"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-heading compact">
+          <p class="eyebrow">Selected repositories</p>
+          <h2 id="projects-title">Open work from ByteFork.</h2>
+        </div>
+        <div class="project-grid">
+          <a
+            class="project-card project-card-featured project-repo-card payload-card"
+            href="https://github.com/ByteFork/payloadbox"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="project-repo-lockup">
+              <span class="project-app-icon payload-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"></path>
+                  <path d="M4 6h.01"></path>
+                  <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"></path>
+                  <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"></path>
+                  <path d="M12 18h.01"></path>
+                  <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"></path>
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <path d="m13.41 10.59 5.66-5.66"></path>
+                </svg>
+              </span>
+              <span class="project-repo-text">
+                <span class="project-repo-title">PayloadBox</span>
+                <span class="project-repo-copy"
+                  >Self-hosted HTTP Request Inspector</span
+                >
+              </span>
+            </span>
+            <span
+              class="project-more-arrow project-repo-arrow"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 16 16">
+                <path
+                  d="M3 8h9.5M9 4.5 12.5 8 9 11.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </span>
+          </a>
+          <a
+            class="project-card project-card-featured project-repo-card helm-card"
+            href="https://github.com/ByteFork/helm-charts"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="project-repo-lockup">
+              <span class="project-app-icon helm-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path
+                    d="M15 22h7v8h9v-8h7v24h-7v-9h-9v9h-7V22Z"
+                    fill="currentColor"
+                  ></path>
+                  <path d="M42 22h7v24h-7V22Z" fill="currentColor"></path>
+                  <path
+                    d="M13 16c5-6 12-9 19-9s14 3 19 9"
+                    stroke="currentColor"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  ></path>
+                  <path
+                    d="M13 49c5 6 12 8 19 8s14-2 19-8"
+                    stroke="currentColor"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  ></path>
+                  <circle cx="8" cy="32" r="4" fill="currentColor"></circle>
+                  <circle cx="56" cy="32" r="4" fill="currentColor"></circle>
+                </svg>
+              </span>
+              <span class="project-repo-text">
+                <span class="project-repo-title">helm-charts</span>
+                <span class="project-repo-copy"
+                  >ByteFork Kubernetes Helm Charts</span
+                >
+              </span>
+            </span>
+            <span
+              class="project-more-arrow project-repo-arrow"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 16 16">
+                <path
+                  d="M3 8h9.5M9 4.5 12.5 8 9 11.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </span>
+          </a>
+          <div class="project-card bench-card">
+            <span class="bench-card-tag">On the bench</span>
+            <span class="bench-card-copy"
+              >When the data says something interesting, you'll know about
+              it.</span
+            >
+            <span class="bench-card-status">Queued</span>
+          </div>
+          <div class="project-card bench-card">
+            <span class="bench-card-tag">On the bench</span>
+            <span class="bench-card-copy"
+              >Test Triage. Sorted before you open the tab.</span
+            >
+            <span class="bench-card-status">Planned</span>
+          </div>
+          <div class="project-card bench-card">
+            <span class="bench-card-tag">On the bench</span>
+            <span class="bench-card-copy"
+              >Knowing your build the way you know your prod.</span
+            >
+            <span class="bench-card-status">Exploring</span>
+          </div>
+          <a
+            class="project-card project-card-more"
+            href="https://github.com/ByteFork"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="project-more-inner">
+              <span class="project-more-head">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M12 .5a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.04c-3.34.72-4.04-1.42-4.04-1.42-.54-1.38-1.32-1.75-1.32-1.75-1.08-.74.08-.72.08-.72 1.2.08 1.84 1.23 1.84 1.23 1.06 1.82 2.8 1.3 3.48.99.1-.78.42-1.3.76-1.6-2.66-.3-5.46-1.34-5.46-5.94 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.46 11.46 0 0 1 6 0C17 4.63 18 4.95 18 4.95c.65 1.66.24 2.88.12 3.18.76.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.63-5.48 5.93.43.38.82 1.1.82 2.23v3.3c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"
+                  ></path>
+                </svg>
+                <span class="project-more-title">More on GitHub</span>
+              </span>
+              <span class="project-more-copy"
+                >Browse the organization profile and current repositories.</span
+              >
+            </span>
+            <span class="project-more-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16">
+                <path
+                  d="M3 8h9.5M9 4.5 12.5 8 9 11.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section
+        class="section principles"
+        id="principles"
+        aria-labelledby="principles-title"
+      >
+        <div class="section-heading compact">
+          <p class="eyebrow">Principles</p>
+          <h2 id="principles-title">
+            Simple systems. Fast feedback. Maintainable automation.
+          </h2>
+        </div>
+        <ol class="principle-list">
+          <li>
+            <span class="principle-num">01</span>
+            <div class="principle-body">
+              <h3>Code that can be read under pressure.</h3>
+              <p>
+                Boring control flow, named things, small files. The page someone
+                opens at 2am should not be the cleverest one in the repo.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">02</span>
+            <div class="principle-body">
+              <h3>Keep the path from change to signal short.</h3>
+              <p>
+                Tight feedback loops &mdash; local first, then CI, then prod. A
+                test you have to wait for is a test you stop running.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">03</span>
+            <div class="principle-body">
+              <h3>Make infrastructure observable and repeatable.</h3>
+              <p>
+                If it can't be re-applied from a clean machine, it isn't
+                infrastructure &mdash; it's an artifact. Logs, metrics, and
+                config all in one frame.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">04</span>
+            <div class="principle-body">
+              <h3>Use boring pieces where boring pieces are enough.</h3>
+              <p>
+                Postgres, cron, files on disk. The novelty budget belongs in the
+                problem, not the plumbing.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num">05</span>
+            <div class="principle-body">
+              <h3>Make the weird observable.</h3>
+              <p>
+                Surface the strange behavior &mdash; the long-tail latency, the
+                retry storm, the dropped event &mdash; before someone has to go
+                looking for it.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-lede">
+        <p class="eyebrow">Contact</p>
+        <h2>Need focused engineering help?</h2>
+        <p class="footer-copy">
+          Short engagements, infrastructure rescues, and quiet developer
+          tooling. Tell us what's slow.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <a class="footer-link primary" href="mailto:hello@bytefork.io">
+          <span>hello@bytefork.io</span>
+          <svg aria-hidden="true" viewBox="0 0 16 16">
+            <path
+              d="M3 8h9.5M9 4.5 12.5 8 9 11.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></path>
+          </svg>
+        </a>
+        <a
+          class="footer-link icon-link"
+          href="https://github.com/ByteFork"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="ByteFork on GitHub"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M12 .5a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.04c-3.34.72-4.04-1.42-4.04-1.42-.54-1.38-1.32-1.75-1.32-1.75-1.08-.74.08-.72.08-.72 1.2.08 1.84 1.23 1.84 1.23 1.06 1.82 2.8 1.3 3.48.99.1-.78.42-1.3.76-1.6-2.66-.3-5.46-1.34-5.46-5.94 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.46 11.46 0 0 1 6 0C17 4.63 18 4.95 18 4.95c.65 1.66.24 2.88.12 3.18.76.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.63-5.48 5.93.43.38.82 1.1.82 2.23v3.3c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"
+            ></path>
+          </svg>
+        </a>
+      </div>
+      <div class="footer-meta">
+        <span>© <span id="year">2026</span> ByteFork</span>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <span>Built quietly.</span>
+      </div>
+    </footer>
+
+    <script>
+      // Sticky-header hairline reveal on scroll.
+      (function () {
+        var header = document.querySelector(".site-header");
+        if (!header) return;
+        var update = function () {
+          if (window.scrollY > 4) header.classList.add("is-scrolled");
+          else header.classList.remove("is-scrolled");
+        };
+        update();
+        window.addEventListener("scroll", update, { passive: true });
+      })();
+
+      // Year stamp.
+      (function () {
+        var y = document.getElementById("year");
+        if (y) y.textContent = new Date().getFullYear();
+      })();
+    </script>
+  </body>
+</html>
