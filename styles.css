@@ -990,6 +990,10 @@ h1 em {
     padding: 14px 20px;
   }
 
+  .site-header::after {
+    opacity: 1;
+  }
+
   .site-nav {
     gap: 0;
   }
@@ -1004,8 +1008,12 @@ h1 em {
   }
 
   .hero {
-    padding: 56px 20px 56px;
+    padding: 24px 20px 56px;
     text-align: left;
+  }
+
+  h1 {
+    font-size: clamp(44px, 13vw, 56px);
   }
 
   .hero-meta {
