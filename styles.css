@@ -959,10 +959,8 @@ h1 em {
     padding: 72px 24px 64px;
   }
 
-  .hero-glyph {
-    width: clamp(280px, 60vw, 480px);
-    right: -100px;
-    opacity: 0.45;
+  .hero-art {
+    display: none;
   }
 
   .intro {
@@ -1001,13 +999,13 @@ h1 em {
     font-size: 13px;
   }
 
+  .site-nav a:first-child {
+    padding-left: 0;
+  }
+
   .hero {
     padding: 56px 20px 56px;
     text-align: left;
-  }
-
-  .hero-glyph {
-    opacity: 0.28;
   }
 
   .hero-meta {
